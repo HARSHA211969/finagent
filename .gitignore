@@ -1,0 +1,13 @@
+.env
+secrets/
+data/*.sqlite*
+evals/results/*.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/dist/
+.venv/
+frontend/tsconfig.tsbuildinfo
+.DS_Store

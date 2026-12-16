@@ -1,0 +1,1903 @@
+{
+  "version": 1,
+  "generated_by": "scripts/build_golden_set.py",
+  "notes": "Synthetic, anonymized. Amounts in INR. Ground truth follows the reconciliation rules in README.",
+  "messages": [
+    {
+      "id": "g001",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-04T09:21:00",
+      "body": "Sent Rs.412.00\nFrom HDFC Bank A/C *4521\nTo Swiggy\nOn 04/10/26\nRef 881399869879\nNot You?\nCall 18002586161/SMS BLOCK UPI to 7308080808",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "412.00",
+        "net_amount": "412.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "881399869879",
+        "original_reference_id": null,
+        "txn_date": "2026-10-04",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g002",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-10-19T15:16:00",
+      "body": "Dear UPI user A/C X4521 debited by 289.50 on date 19Oct26 trf to SWIGGY Refno 091141707536. If not u? call 1800111109. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "289.50",
+        "net_amount": "289.50",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "091141707536",
+        "original_reference_id": null,
+        "txn_date": "2026-10-19",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g003",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-11-06T12:23:00",
+      "body": "ICICI Bank Acct XX521 debited for Rs 534.00 on 06-Nov-26; Swiggy credited. UPI:568151884472. Call 18002662 for dispute. SMS BLOCK 521 to 9215676766.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "534.00",
+        "net_amount": "534.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "568151884472",
+        "original_reference_id": null,
+        "txn_date": "2026-11-06",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "icici"
+      ]
+    },
+    {
+      "id": "g004",
+      "source": "sms",
+      "sender": "AX-AXISBK",
+      "subject": "",
+      "received_at": "2026-11-09T22:42:00",
+      "body": "INR 618.00 debited\nA/c no. XX4521\n09-11-26, 22:41:00\nUPI/P2M/940557616987/ZOMATO\nNot you? SMS BLOCKUPI Cust ID to 919951860002\nAxis Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Zomato",
+        "gross_amount": "618.00",
+        "net_amount": "618.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "940557616987",
+        "original_reference_id": null,
+        "txn_date": "2026-11-09",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "axis"
+      ]
+    },
+    {
+      "id": "g005",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-22T21:08:00",
+      "body": "Sent Rs.355.00\nFrom HDFC Bank A/C *4521\nTo Zomato\nOn 22/11/26\nRef 689768469788\nNot You?\nCall 18002586161/SMS BLOCK UPI to 7308080808",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Zomato",
+        "gross_amount": "355.00",
+        "net_amount": "355.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "689768469788",
+        "original_reference_id": null,
+        "txn_date": "2026-11-22",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g006",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-10-07T20:02:00",
+      "body": "Dear UPI user A/C X4521 debited by 1,240.00 on date 07Oct26 trf to BLINKIT Refno 932081967273. If not u? call 1800111109. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Blinkit",
+        "gross_amount": "1240.00",
+        "net_amount": "1240.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "932081967273",
+        "original_reference_id": null,
+        "txn_date": "2026-10-07",
+        "category": "Groceries",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g007",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-11-14T21:57:00",
+      "body": "ICICI Bank Acct XX521 debited for Rs 687.25 on 14-Nov-26; Zepto credited. UPI:177848648876. Call 18002662 for dispute. SMS BLOCK 521 to 9215676766.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Zepto",
+        "gross_amount": "687.25",
+        "net_amount": "687.25",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "177848648876",
+        "original_reference_id": null,
+        "txn_date": "2026-11-14",
+        "category": "Groceries",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "icici"
+      ]
+    },
+    {
+      "id": "g008",
+      "source": "sms",
+      "sender": "AX-AXISBK",
+      "subject": "",
+      "received_at": "2026-11-02T14:13:00",
+      "body": "INR 860.00 debited\nA/c no. XX4521\n02-11-26, 14:12:00\nUPI/P2M/440029787534/SRI SAI KIRANA\nNot you? SMS BLOCKUPI Cust ID to 919951860002\nAxis Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Sri Sai Kirana",
+        "gross_amount": "860.00",
+        "net_amount": "860.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "440029787534",
+        "original_reference_id": null,
+        "txn_date": "2026-11-02",
+        "category": "Groceries",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "axis"
+      ]
+    },
+    {
+      "id": "g009",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-11T19:32:00",
+      "body": "Sent Rs.342.00\nFrom HDFC Bank A/C *4521\nTo Uber\nOn 11/10/26\nRef 787680457178\nNot You?\nCall 18002586161/SMS BLOCK UPI to 7308080808",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Uber",
+        "gross_amount": "342.00",
+        "net_amount": "342.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "787680457178",
+        "original_reference_id": null,
+        "txn_date": "2026-10-11",
+        "category": "Transport",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g010",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-10-15T12:29:00",
+      "body": "Dear UPI user A/C X4521 debited by 96.00 on date 15Oct26 trf to RAPIDO Refno 267147513627. If not u? call 1800111109. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Rapido",
+        "gross_amount": "96.00",
+        "net_amount": "96.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "267147513627",
+        "original_reference_id": null,
+        "txn_date": "2026-10-15",
+        "category": "Transport",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g011",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-10-25T22:01:00",
+      "body": "ICICI Bank Acct XX521 debited for Rs 278.00 on 25-Oct-26; Uber credited. UPI:107981933190. Call 18002662 for dispute. SMS BLOCK 521 to 9215676766.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Uber",
+        "gross_amount": "278.00",
+        "net_amount": "278.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "107981933190",
+        "original_reference_id": null,
+        "txn_date": "2026-10-25",
+        "category": "Transport",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "icici"
+      ]
+    },
+    {
+      "id": "g012",
+      "source": "sms",
+      "sender": "AX-AXISBK",
+      "subject": "",
+      "received_at": "2026-11-03T20:35:00",
+      "body": "INR 1,500.00 debited\nA/c no. XX4521\n03-11-26, 20:34:00\nUPI/P2M/452059972837/HPCL PETROL PUMP\nNot you? SMS BLOCKUPI Cust ID to 919951860002\nAxis Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "HPCL Petrol Pump",
+        "gross_amount": "1500.00",
+        "net_amount": "1500.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "452059972837",
+        "original_reference_id": null,
+        "txn_date": "2026-11-03",
+        "category": "Fuel",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "axis"
+      ]
+    },
+    {
+      "id": "g013",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-27T17:09:00",
+      "body": "Sent Rs.745.80\nFrom HDFC Bank A/C *4521\nTo Apollo Pharmacy\nOn 27/10/26\nRef 984162294866\nNot You?\nCall 18002586161/SMS BLOCK UPI to 7308080808",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Apollo Pharmacy",
+        "gross_amount": "745.80",
+        "net_amount": "745.80",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "984162294866",
+        "original_reference_id": null,
+        "txn_date": "2026-10-27",
+        "category": "Health",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g014",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-11-08T20:10:00",
+      "body": "Dear UPI user A/C X4521 debited by 520.00 on date 08Nov26 trf to BOOKMYSHOW Refno 836016105500. If not u? call 1800111109. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "BookMyShow",
+        "gross_amount": "520.00",
+        "net_amount": "520.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "836016105500",
+        "original_reference_id": null,
+        "txn_date": "2026-11-08",
+        "category": "Entertainment",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g015",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-10-12T16:31:00",
+      "body": "ICICI Bank Acct XX521 debited for Rs 1,200.00 on 12-Oct-26; Ravi Teja credited. UPI:547517799229. Call 18002662 for dispute. SMS BLOCK 521 to 9215676766.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Ravi Teja",
+        "gross_amount": "1200.00",
+        "net_amount": "1200.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "transfer",
+        "reference_id": "547517799229",
+        "original_reference_id": null,
+        "txn_date": "2026-10-12",
+        "category": "Transfers",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "icici"
+      ]
+    },
+    {
+      "id": "g016",
+      "source": "sms",
+      "sender": "AX-AXISBK",
+      "subject": "",
+      "received_at": "2026-11-16T16:14:00",
+      "body": "INR 650.00 debited\nA/c no. XX4521\n16-11-26, 16:13:00\nUPI/P2M/695793186032/RAVI TEJA\nNot you? SMS BLOCKUPI Cust ID to 919951860002\nAxis Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Ravi Teja",
+        "gross_amount": "650.00",
+        "net_amount": "650.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "transfer",
+        "reference_id": "695793186032",
+        "original_reference_id": null,
+        "txn_date": "2026-11-16",
+        "category": "Transfers",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_debit",
+        "axis"
+      ]
+    },
+    {
+      "id": "g017",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-05T08:41:00",
+      "body": "Received Rs.600.00 in your HDFC Bank A/C *4521 from raviteja@okaxis on 05/10/26. Ref 807370283822. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Ravi Teja",
+        "gross_amount": "600.00",
+        "net_amount": "600.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "transfer",
+        "reference_id": "807370283822",
+        "original_reference_id": null,
+        "txn_date": "2026-10-05",
+        "category": "Transfers",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_credit"
+      ]
+    },
+    {
+      "id": "g018",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-20T18:54:00",
+      "body": "Received Rs.1,500.00 in your HDFC Bank A/C *4521 from kiranm@okaxis on 20/11/26. Ref 264686164252. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Kiran M",
+        "gross_amount": "1500.00",
+        "net_amount": "1500.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "transfer",
+        "reference_id": "264686164252",
+        "original_reference_id": null,
+        "txn_date": "2026-11-20",
+        "category": "Transfers",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_credit"
+      ]
+    },
+    {
+      "id": "g019",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-11-13T12:29:00",
+      "body": "Dear SBI UPI User, ur A/c X4521 credited by Rs25.00 on 13Nov26 by (Ref no 764725877188) from CRED CASHBACK",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "CRED",
+        "gross_amount": "25.00",
+        "net_amount": "25.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "764725877188",
+        "original_reference_id": null,
+        "txn_date": "2026-11-13",
+        "category": "Income",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_credit",
+        "cashback"
+      ]
+    },
+    {
+      "id": "g020",
+      "source": "sms",
+      "sender": "AD-SBICRD",
+      "subject": "",
+      "received_at": "2026-10-12T20:17:00",
+      "body": "Rs.1,249.00 spent on your SBI Credit Card ending 7732 at AMAZON on 12/10/26. Trxn. not done by you? Report at https://sbicard.com/Dispute",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Amazon",
+        "gross_amount": "1249.00",
+        "net_amount": "1249.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-10-12",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "card_spend",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g021",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-15T21:06:00",
+      "body": "Thank you for using your HDFC Bank Credit Card ending 8812 for Rs 2,499.00 at MYNTRA on 2026-10-15:21:06:00. Authorization code:- 330175",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Myntra",
+        "gross_amount": "2499.00",
+        "net_amount": "2499.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "330175",
+        "original_reference_id": null,
+        "txn_date": "2026-10-15",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "card_spend",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g022",
+      "source": "sms",
+      "sender": "AD-SBICRD",
+      "subject": "",
+      "received_at": "2026-11-18T14:34:00",
+      "body": "Rs.465.00 spent on your SBI Credit Card ending 7732 at THIRD WAVE COFFEE on 18/11/26. Trxn. not done by you? Report at https://sbicard.com/Dispute",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Third Wave Coffee",
+        "gross_amount": "465.00",
+        "net_amount": "465.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-11-18",
+        "category": "Dining out",
+        "expect_review": false
+      },
+      "tags": [
+        "card_spend",
+        "sbi"
+      ]
+    },
+    {
+      "id": "g023",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-24T20:53:00",
+      "body": "Thank you for using your HDFC Bank Credit Card ending 8812 for Rs 6,999.00 at CROMA on 2026-11-24:20:53:00. Authorization code:- 205258",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Croma",
+        "gross_amount": "6999.00",
+        "net_amount": "6999.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "205258",
+        "original_reference_id": null,
+        "txn_date": "2026-11-24",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "card_spend",
+        "hdfc"
+      ]
+    },
+    {
+      "id": "g024",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-21T18:36:00",
+      "body": "Your transaction of Rs 4,999.00 on HDFC Bank Credit Card x8812 at FLIPKART on 21-10-2026 was declined due to insufficient credit limit.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Flipkart",
+        "gross_amount": "4999.00",
+        "net_amount": "4999.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-10-21",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "card_declined"
+      ]
+    },
+    {
+      "id": "g025",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-26T20:34:00",
+      "body": "Your transaction of Rs 3,150.00 on HDFC Bank Credit Card x8812 at AMAZON on 26-11-2026 was declined due to insufficient credit limit.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Amazon",
+        "gross_amount": "3150.00",
+        "net_amount": "3150.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-11-26",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "card_declined"
+      ]
+    },
+    {
+      "id": "g026",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-10-28T11:07:00",
+      "body": "Your UPI transaction of Rs.560.00 to swiggy@icici on 28-Oct-26 has FAILED. Amount debited, if any, will be reversed within 48 hrs. UPI Ref: 948939494821",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "560.00",
+        "net_amount": "560.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "payment",
+        "reference_id": "948939494821",
+        "original_reference_id": null,
+        "txn_date": "2026-10-28",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "upi_failed"
+      ]
+    },
+    {
+      "id": "g027",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-05T06:50:00",
+      "body": "Rs.649.00 debited from A/c XX4521 on 05-10-26 towards NETFLIX for e-mandate (UMRN HDFC9145244106460013). Ref 416210521854. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Netflix",
+        "gross_amount": "649.00",
+        "net_amount": "649.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "mandate",
+        "reference_id": "416210521854",
+        "original_reference_id": null,
+        "txn_date": "2026-10-05",
+        "category": "Subscriptions",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate"
+      ]
+    },
+    {
+      "id": "g028",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-05T06:01:00",
+      "body": "Rs.649.00 debited from A/c XX4521 on 05-11-26 towards NETFLIX for e-mandate (UMRN HDFC5939761584645060). Ref 411895579906. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Netflix",
+        "gross_amount": "649.00",
+        "net_amount": "649.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "mandate",
+        "reference_id": "411895579906",
+        "original_reference_id": null,
+        "txn_date": "2026-11-05",
+        "category": "Subscriptions",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate"
+      ]
+    },
+    {
+      "id": "g029",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-10T06:18:00",
+      "body": "Rs.119.00 debited from A/c XX4521 on 10-11-26 towards SPOTIFY for e-mandate (UMRN HDFC0129110285940692). Ref 541465908538. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Spotify",
+        "gross_amount": "119.00",
+        "net_amount": "119.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "mandate",
+        "reference_id": "541465908538",
+        "original_reference_id": null,
+        "txn_date": "2026-11-10",
+        "category": "Subscriptions",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate"
+      ]
+    },
+    {
+      "id": "g030",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "AutoPay payment failed for cult.fit",
+      "received_at": "2026-10-15T07:22:00",
+      "body": "<html><body><h2>AutoPay payment failed</h2>\n<p>Hi, your scheduled AutoPay payment of <b>₹1,499.00</b> to <b>cult.fit</b> on 15 Oct 2026 could not be\nprocessed because of <b>insufficient balance</b> in your bank account.</p>\n<p>Subscription ID: sub_caaR3cuQ3JMkBu<br>Payment ID: pay_xkvmbS4KQBBTkg</p>\n<p>We will retry in 24 hours.</p><p>— Team Razorpay</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "cult.fit",
+        "gross_amount": "1499.00",
+        "net_amount": "1499.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "mandate",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-10-15",
+        "category": "Health",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate_failed",
+        "html"
+      ]
+    },
+    {
+      "id": "g031",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-07T09:26:00",
+      "body": "e-NACH debit of Rs.3,250.00 for BAJAJ FINANCE LTD presented on 07-11-26 returned unpaid - reason: Balance Insufficient. Charges may apply. -HDFC Bank",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Bajaj Finance",
+        "gross_amount": "3250.00",
+        "net_amount": "3250.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "mandate",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-11-07",
+        "category": "Other",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate_failed"
+      ]
+    },
+    {
+      "id": "g032",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-10-10T06:16:00",
+      "body": "Your UPI AutoPay mandate execution of Rs 119.00 for SPOTIFY on 10Oct26 has been declined by your bank. Please ensure sufficient balance. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Spotify",
+        "gross_amount": "119.00",
+        "net_amount": "119.00",
+        "direction": "debit",
+        "status": "failed",
+        "txn_type": "mandate",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-10-10",
+        "category": "Subscriptions",
+        "expect_review": false
+      },
+      "tags": [
+        "mandate_failed"
+      ]
+    },
+    {
+      "id": "g033",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Payment successful for ₹2,499.00 to Unacademy",
+      "received_at": "2026-10-03T13:08:00",
+      "body": "<html><body><table>\n<tr><td colspan=2><h2>Payment successful</h2></td></tr>\n<tr><td>Paid to</td><td><b>Unacademy</b></td></tr>\n<tr><td>Amount</td><td>₹2,499.00</td></tr>\n<tr><td>Payment ID</td><td>pay_spF7MmCt96i6SX</td></tr>\n<tr><td>Method</td><td>Card</td></tr>\n<tr><td>Paid on</td><td>03 Oct 2026, 01:08 PM</td></tr>\n</table><p>This is a payment receipt from Razorpay on behalf of Unacademy.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Unacademy",
+        "gross_amount": "2499.00",
+        "net_amount": "2499.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "pay_spF7MmCt96i6SX",
+        "original_reference_id": null,
+        "txn_date": "2026-10-03",
+        "category": "Education",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "html"
+      ]
+    },
+    {
+      "id": "g034",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Payment successful for ₹1,899.00 to Decathlon Sports",
+      "received_at": "2026-10-17T18:33:00",
+      "body": "<html><body><table>\n<tr><td colspan=2><h2>Payment successful</h2></td></tr>\n<tr><td>Paid to</td><td><b>Decathlon Sports</b></td></tr>\n<tr><td>Amount</td><td>₹1,899.00</td></tr>\n<tr><td>Payment ID</td><td>pay_2zWDu7AsRgDQvi</td></tr>\n<tr><td>Method</td><td>Card</td></tr>\n<tr><td>Paid on</td><td>17 Oct 2026, 06:33 PM</td></tr>\n</table><p>This is a payment receipt from Razorpay on behalf of Decathlon Sports.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Decathlon Sports",
+        "gross_amount": "1899.00",
+        "net_amount": "1899.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "pay_2zWDu7AsRgDQvi",
+        "original_reference_id": null,
+        "txn_date": "2026-10-17",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "html"
+      ]
+    },
+    {
+      "id": "g035",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Payment successful for ₹649.00 to Urban Company",
+      "received_at": "2026-11-12T21:09:00",
+      "body": "<html><body><table>\n<tr><td colspan=2><h2>Payment successful</h2></td></tr>\n<tr><td>Paid to</td><td><b>Urban Company</b></td></tr>\n<tr><td>Amount</td><td>₹649.00</td></tr>\n<tr><td>Payment ID</td><td>pay_z9bxZ4Qm7TX9NZ</td></tr>\n<tr><td>Method</td><td>UPI</td></tr>\n<tr><td>Paid on</td><td>12 Nov 2026, 09:09 PM</td></tr>\n</table><p>This is a payment receipt from Razorpay on behalf of Urban Company.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Urban Company",
+        "gross_amount": "649.00",
+        "net_amount": "649.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "pay_z9bxZ4Qm7TX9NZ",
+        "original_reference_id": null,
+        "txn_date": "2026-11-12",
+        "category": "Other",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "html"
+      ]
+    },
+    {
+      "id": "g036",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Payment successful for ₹780.00 to Hyderabad Book Depot",
+      "received_at": "2026-11-29T13:29:00",
+      "body": "<html><body><table>\n<tr><td colspan=2><h2>Payment successful</h2></td></tr>\n<tr><td>Paid to</td><td><b>Hyderabad Book Depot</b></td></tr>\n<tr><td>Amount</td><td>₹780.00</td></tr>\n<tr><td>Payment ID</td><td>pay_sfm5g4vpVNLscK</td></tr>\n<tr><td>Method</td><td>Netbanking</td></tr>\n<tr><td>Paid on</td><td>29 Nov 2026, 01:29 PM</td></tr>\n</table><p>This is a payment receipt from Razorpay on behalf of Hyderabad Book Depot.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Hyderabad Book Depot",
+        "gross_amount": "780.00",
+        "net_amount": "780.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "pay_sfm5g4vpVNLscK",
+        "original_reference_id": null,
+        "txn_date": "2026-11-29",
+        "category": "Education",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "html"
+      ]
+    },
+    {
+      "id": "g037",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Payment successful for ₹412.00 to Swiggy",
+      "received_at": "2026-10-04T09:24:00",
+      "body": "<html><body><table>\n<tr><td colspan=2><h2>Payment successful</h2></td></tr>\n<tr><td>Paid to</td><td><b>Swiggy</b></td></tr>\n<tr><td>Amount</td><td>₹412.00</td></tr>\n<tr><td>Payment ID</td><td>pay_hAY67jwc4CsMFV</td></tr><tr><td>RRN</td><td>881399869879</td></tr>\n<tr><td>Method</td><td>UPI</td></tr>\n<tr><td>Paid on</td><td>04 Oct 2026, 09:24 AM</td></tr>\n</table><p>This is a payment receipt from Razorpay on behalf of Swiggy.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "412.00",
+        "net_amount": "412.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "881399869879",
+        "original_reference_id": null,
+        "txn_date": "2026-10-04",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "html",
+        "cross_source_duplicate"
+      ]
+    },
+    {
+      "id": "g038",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Refund processed for ₹1,899.00",
+      "received_at": "2026-10-24T13:34:00",
+      "body": "<html><body><h2>Refund processed</h2>\n<p>A refund of <b>₹1,899.00</b> has been initiated by <b>Decathlon Sports</b> for your payment <b>pay_2zWDu7AsRgDQvi</b>.</p>\n<p>Refund ID: rfnd_ySJxzGBkP88wpV<br>Processed on: 24 Oct 2026</p>\n<p>It will reach your account in 5-7 working days.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Decathlon Sports",
+        "gross_amount": "1899.00",
+        "net_amount": "1899.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "refund",
+        "reference_id": "rfnd_ySJxzGBkP88wpV",
+        "original_reference_id": "pay_2zWDu7AsRgDQvi",
+        "txn_date": "2026-10-24",
+        "category": "Shopping",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "refund",
+        "html"
+      ]
+    },
+    {
+      "id": "g039",
+      "source": "email",
+      "sender": "no-reply@razorpay.com",
+      "subject": "Refund processed for ₹649.00",
+      "received_at": "2026-11-14T17:02:00",
+      "body": "<html><body><h2>Refund processed</h2>\n<p>A refund of <b>₹649.00</b> has been initiated by <b>Urban Company</b> for your payment <b>pay_z9bxZ4Qm7TX9NZ</b>.</p>\n<p>Refund ID: rfnd_bakj5tuLiGFKya<br>Processed on: 14 Nov 2026</p>\n<p>It will reach your account in 5-7 working days.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Urban Company",
+        "gross_amount": "649.00",
+        "net_amount": "649.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "refund",
+        "reference_id": "rfnd_bakj5tuLiGFKya",
+        "original_reference_id": "pay_z9bxZ4Qm7TX9NZ",
+        "txn_date": "2026-11-14",
+        "category": "Other",
+        "expect_review": false
+      },
+      "tags": [
+        "razorpay",
+        "refund",
+        "html"
+      ]
+    },
+    {
+      "id": "g040",
+      "source": "email",
+      "sender": "receipts@cashfree.com",
+      "subject": "Payment Receipt - ACT Fibernet",
+      "received_at": "2026-10-06T13:35:00",
+      "body": "Cashfree Payments - Payment Receipt\nMerchant: ACT Fibernet\nOrder ID: CF4409324484\nTransaction ID: 5263097658280258\nAmount Paid: INR 1,179.00\nPayment Mode: UPI\nStatus: SUCCESS\nDate: 06-10-2026 13:35\nThank you for your payment.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "ACT Fibernet",
+        "gross_amount": "1179.00",
+        "net_amount": "1179.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "5263097658280258",
+        "original_reference_id": null,
+        "txn_date": "2026-10-06",
+        "category": "Utilities",
+        "expect_review": false
+      },
+      "tags": [
+        "cashfree"
+      ]
+    },
+    {
+      "id": "g041",
+      "source": "email",
+      "sender": "receipts@cashfree.com",
+      "subject": "Payment Receipt - Shree Coaching Centre",
+      "received_at": "2026-10-09T10:10:00",
+      "body": "Cashfree Payments - Payment Receipt\nMerchant: Shree Coaching Centre\nOrder ID: CF0180515438\nTransaction ID: 2993215711649415\nAmount Paid: INR 3,500.00\nPayment Mode: UPI\nStatus: SUCCESS\nDate: 09-10-2026 10:10\nThank you for your payment.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Shree Coaching Centre",
+        "gross_amount": "3500.00",
+        "net_amount": "3500.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "2993215711649415",
+        "original_reference_id": null,
+        "txn_date": "2026-10-09",
+        "category": "Education",
+        "expect_review": false
+      },
+      "tags": [
+        "cashfree"
+      ]
+    },
+    {
+      "id": "g042",
+      "source": "email",
+      "sender": "receipts@cashfree.com",
+      "subject": "Payment Receipt - TSSPDCL",
+      "received_at": "2026-11-18T15:58:00",
+      "body": "Cashfree Payments - Payment Receipt\nMerchant: TSSPDCL\nOrder ID: CF7188357951\nTransaction ID: 1174432568855765\nAmount Paid: INR 1,342.00\nPayment Mode: UPI\nStatus: SUCCESS\nDate: 18-11-2026 15:58\nThank you for your payment.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "TSSPDCL",
+        "gross_amount": "1342.00",
+        "net_amount": "1342.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "1174432568855765",
+        "original_reference_id": null,
+        "txn_date": "2026-11-18",
+        "category": "Utilities",
+        "expect_review": false
+      },
+      "tags": [
+        "cashfree"
+      ]
+    },
+    {
+      "id": "g043",
+      "source": "email",
+      "sender": "ebill@petpooja.com",
+      "subject": "Your bill from Paradise Biryani",
+      "received_at": "2026-10-11T20:11:00",
+      "body": "<html><body><h3>Paradise Biryani</h3><p>Bill No: PP37355696 | Date: 11/10/2026 20:11</p>\n<table><tr><th>Item</th><th>Qty</th><th>Amount</th></tr><tr><td>Chicken Biryani</td><td>2</td><td>760.00</td></tr>\n<tr><td>Double Ka Meetha</td><td>1</td><td>120.00</td></tr>\n<tr><td>Sub Total</td><td></td><td>880.00</td></tr>\n<tr><td>CGST 2.5%</td><td></td><td>22.00</td></tr>\n<tr><td>SGST 2.5%</td><td></td><td>22.00</td></tr>\n<tr><td><b>Grand Total</b></td><td></td><td><b>₹924.00</b></td></tr></table>\n<p>Paid via UPI. Powered by Petpooja.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Paradise Biryani",
+        "gross_amount": "924.00",
+        "net_amount": "924.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "bill",
+        "reference_id": "PP37355696",
+        "original_reference_id": null,
+        "txn_date": "2026-10-11",
+        "category": "Dining out",
+        "expect_review": false
+      },
+      "tags": [
+        "petpooja",
+        "html"
+      ]
+    },
+    {
+      "id": "g044",
+      "source": "email",
+      "sender": "ebill@petpooja.com",
+      "subject": "Your bill from Chutneys",
+      "received_at": "2026-10-26T20:13:00",
+      "body": "<html><body><h3>Chutneys</h3><p>Bill No: PP27926451 | Date: 26/10/2026 20:13</p>\n<table><tr><th>Item</th><th>Qty</th><th>Amount</th></tr><tr><td>Ghee Idli</td><td>2</td><td>280.00</td></tr>\n<tr><td>Filter Coffee</td><td>2</td><td>120.00</td></tr>\n<tr><td>Sub Total</td><td></td><td>400.00</td></tr><tr><td>Discount</td><td></td><td>-40.00</td></tr>\n<tr><td>CGST 2.5%</td><td></td><td>9.00</td></tr>\n<tr><td>SGST 2.5%</td><td></td><td>9.00</td></tr>\n<tr><td><b>Grand Total</b></td><td></td><td><b>₹378.00</b></td></tr></table>\n<p>Paid via UPI. Powered by Petpooja.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Chutneys",
+        "gross_amount": "418.00",
+        "net_amount": "378.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "bill",
+        "reference_id": "PP27926451",
+        "original_reference_id": null,
+        "txn_date": "2026-10-26",
+        "category": "Dining out",
+        "expect_review": false
+      },
+      "tags": [
+        "petpooja",
+        "html"
+      ]
+    },
+    {
+      "id": "g045",
+      "source": "email",
+      "sender": "ebill@petpooja.com",
+      "subject": "Your bill from Ohri's Jiva Imperia",
+      "received_at": "2026-11-15T20:20:00",
+      "body": "<html><body><h3>Ohri's Jiva Imperia</h3><p>Bill No: PP47428435 | Date: 15/11/2026 20:20</p>\n<table><tr><th>Item</th><th>Qty</th><th>Amount</th></tr><tr><td>Veg Thali</td><td>2</td><td>900.00</td></tr>\n<tr><td>Sub Total</td><td></td><td>900.00</td></tr><tr><td>Discount</td><td></td><td>-90.00</td></tr>\n<tr><td>CGST 2.5%</td><td></td><td>20.25</td></tr>\n<tr><td>SGST 2.5%</td><td></td><td>20.25</td></tr>\n<tr><td><b>Grand Total</b></td><td></td><td><b>₹850.50</b></td></tr></table>\n<p>Paid via UPI. Powered by Petpooja.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Ohri's Jiva Imperia",
+        "gross_amount": "940.50",
+        "net_amount": "850.50",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "bill",
+        "reference_id": "PP47428435",
+        "original_reference_id": null,
+        "txn_date": "2026-11-15",
+        "category": "Dining out",
+        "expect_review": false
+      },
+      "tags": [
+        "petpooja",
+        "html"
+      ]
+    },
+    {
+      "id": "g046",
+      "source": "email",
+      "sender": "ebill@petpooja.com",
+      "subject": "Your bill from Cafe Niloufer",
+      "received_at": "2026-11-28T20:09:00",
+      "body": "<html><body><h3>Cafe Niloufer</h3><p>Bill No: PP81449766 | Date: 28/11/2026 20:09</p>\n<table><tr><th>Item</th><th>Qty</th><th>Amount</th></tr><tr><td>Irani Chai</td><td>4</td><td>120.00</td></tr>\n<tr><td>Osmania Biscuit</td><td>2</td><td>100.00</td></tr>\n<tr><td>Sub Total</td><td></td><td>220.00</td></tr>\n<tr><td>CGST 2.5%</td><td></td><td>5.50</td></tr>\n<tr><td>SGST 2.5%</td><td></td><td>5.50</td></tr>\n<tr><td><b>Grand Total</b></td><td></td><td><b>₹231.00</b></td></tr></table>\n<p>Paid via UPI. Powered by Petpooja.</p></body></html>",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Cafe Niloufer",
+        "gross_amount": "231.00",
+        "net_amount": "231.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "bill",
+        "reference_id": "PP81449766",
+        "original_reference_id": null,
+        "txn_date": "2026-11-28",
+        "category": "Dining out",
+        "expect_review": false
+      },
+      "tags": [
+        "petpooja",
+        "html"
+      ]
+    },
+    {
+      "id": "g047",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Booking Confirmation on IRCTC, Train: 12760 CHARMINAR EXP",
+      "received_at": "2026-10-02T08:35:00",
+      "body": "Electronic Reservation Slip (ERS) - Booking Confirmation\nTransaction ID: 506204842599677\nPNR No: 5651788365\nTrain No/Name: 12760 CHARMINAR EXP\nFrom: SC  To: MAS\nDate of Booking: 02-Oct-2026\nTicket Fare: Rs. 1,210.10\nIRCTC Convenience Fee (incl. GST): Rs. 35.40\nTotal Fare: Rs. 1,245.50\nPayment Mode: UPI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "1245.50",
+        "net_amount": "1245.50",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "booking",
+        "reference_id": "5651788365",
+        "original_reference_id": null,
+        "txn_date": "2026-10-02",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "booking"
+      ]
+    },
+    {
+      "id": "g048",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Booking Confirmation on IRCTC, Train: 12727 GODAVARI EXP",
+      "received_at": "2026-10-20T13:00:00",
+      "body": "Electronic Reservation Slip (ERS) - Booking Confirmation\nTransaction ID: 951838012537392\nPNR No: 0314503784\nTrain No/Name: 12727 GODAVARI EXP\nFrom: HYB  To: VSKP\nDate of Booking: 20-Oct-2026\nTicket Fare: Rs. 855.00\nIRCTC Convenience Fee (incl. GST): Rs. 35.40\nTotal Fare: Rs. 890.40\nPayment Mode: UPI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "890.40",
+        "net_amount": "890.40",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "booking",
+        "reference_id": "0314503784",
+        "original_reference_id": null,
+        "txn_date": "2026-10-20",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "booking"
+      ]
+    },
+    {
+      "id": "g049",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Booking Confirmation on IRCTC, Train: 12723 TELANGANA EXP",
+      "received_at": "2026-11-01T19:19:00",
+      "body": "Electronic Reservation Slip (ERS) - Booking Confirmation\nTransaction ID: 602883755559747\nPNR No: 1968982104\nTrain No/Name: 12723 TELANGANA EXP\nFrom: HYB  To: NDLS\nDate of Booking: 01-Nov-2026\nTicket Fare: Rs. 2,274.60\nIRCTC Convenience Fee (incl. GST): Rs. 35.40\nTotal Fare: Rs. 2,310.00\nPayment Mode: UPI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "2310.00",
+        "net_amount": "2310.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "booking",
+        "reference_id": "1968982104",
+        "original_reference_id": null,
+        "txn_date": "2026-11-01",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "booking"
+      ]
+    },
+    {
+      "id": "g050",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Cancellation of PNR 0314503784",
+      "received_at": "2026-10-23T22:20:00",
+      "body": "Your ticket cancellation request has been processed.\nPNR No: 0314503784\nCancellation ID: CAN407207547\nAmount Paid: Rs. 890.40\nCancellation Charges: Rs. 240.00\nAmount Refunded: Rs. 650.40\nRefund Date: 23-Oct-2026\nThe refund will be credited to the original payment source.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "890.40",
+        "net_amount": "650.40",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "cancellation",
+        "reference_id": "CAN407207547",
+        "original_reference_id": "0314503784",
+        "txn_date": "2026-10-23",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "cancellation"
+      ]
+    },
+    {
+      "id": "g051",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Cancellation of PNR 1968982104",
+      "received_at": "2026-11-04T11:23:00",
+      "body": "Your ticket cancellation request has been processed.\nPNR No: 1968982104\nCancellation ID: CAN486439061\nAmount Paid: Rs. 2,310.00\nCancellation Charges: Rs. 480.00\nAmount Refunded: Rs. 1,830.00\nRefund Date: 04-Nov-2026\nThe refund will be credited to the original payment source.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "2310.00",
+        "net_amount": "1830.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "cancellation",
+        "reference_id": "CAN486439061",
+        "original_reference_id": "1968982104",
+        "txn_date": "2026-11-04",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "cancellation"
+      ]
+    },
+    {
+      "id": "g052",
+      "source": "email",
+      "sender": "ticketadmin@irctc.co.in",
+      "subject": "Cancellation of PNR 8847918895",
+      "received_at": "2026-11-09T19:46:00",
+      "body": "Your ticket cancellation request has been processed.\nPNR No: 8847918895\nCancellation ID: CAN755521824\nAmount Paid: Rs. 655.00\nCancellation Charges: Rs. 120.00\nAmount Refunded: Rs. 535.00\nRefund Date: 09-Nov-2026",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "IRCTC",
+        "gross_amount": "655.00",
+        "net_amount": "535.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "cancellation",
+        "reference_id": "CAN755521824",
+        "original_reference_id": "8847918895",
+        "txn_date": "2026-11-09",
+        "category": "Travel",
+        "expect_review": false
+      },
+      "tags": [
+        "irctc",
+        "cancellation",
+        "orphan"
+      ]
+    },
+    {
+      "id": "g053",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-01T10:55:00",
+      "body": "Update! INR 85,000.00 deposited in HDFC Bank A/c XX4521 on 01-Oct-26 for NEFT Cr-UTIB0000123-ACME ANALYTICS PVT LTD-SALARY. Ref UTIBN88619307336. Avl bal:INR 1,02,340.15",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Acme Analytics",
+        "gross_amount": "85000.00",
+        "net_amount": "85000.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "salary",
+        "reference_id": "UTIBN88619307336",
+        "original_reference_id": null,
+        "txn_date": "2026-10-01",
+        "category": "Income",
+        "expect_review": false
+      },
+      "tags": [
+        "salary"
+      ]
+    },
+    {
+      "id": "g054",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-01T10:32:00",
+      "body": "Update! INR 85,000.00 deposited in HDFC Bank A/c XX4521 on 01-Nov-26 for NEFT Cr-UTIB0000123-ACME ANALYTICS PVT LTD-SALARY. Ref UTIBN82834728556. Avl bal:INR 1,02,340.15",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Acme Analytics",
+        "gross_amount": "85000.00",
+        "net_amount": "85000.00",
+        "direction": "credit",
+        "status": "success",
+        "txn_type": "salary",
+        "reference_id": "UTIBN82834728556",
+        "original_reference_id": null,
+        "txn_date": "2026-11-01",
+        "category": "Income",
+        "expect_review": false
+      },
+      "tags": [
+        "salary"
+      ]
+    },
+    {
+      "id": "g055",
+      "source": "sms",
+      "sender": "VM-SBIINB",
+      "subject": "",
+      "received_at": "2026-10-19T18:34:00",
+      "body": "Dear Customer, Rs.3,000.00 withdrawn at ATM S1NW000123 from A/c X4521 on 19Oct26. Txn# 983298. Avl Bal Rs.41,230.55. Not you? Call 1800111109 -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "SBI ATM",
+        "gross_amount": "3000.00",
+        "net_amount": "3000.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "atm",
+        "reference_id": "983298",
+        "original_reference_id": null,
+        "txn_date": "2026-10-19",
+        "category": "Cash",
+        "expect_review": false
+      },
+      "tags": [
+        "atm"
+      ]
+    },
+    {
+      "id": "g056",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-01T22:20:00",
+      "body": "222900 is the OTP for txn of INR 2,499.00 at MYNTRA on HDFC Bank card ending 8812. Valid till 19:42. Do not share OTP for security reasons.",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "otp"
+      },
+      "tags": [
+        "noise",
+        "otp"
+      ]
+    },
+    {
+      "id": "g057",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-11-03T10:45:00",
+      "body": "OTP for UPI registration is 442248. Do not share it with anyone. -SBI",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "otp"
+      },
+      "tags": [
+        "noise",
+        "otp"
+      ]
+    },
+    {
+      "id": "g058",
+      "source": "sms",
+      "sender": "JD-ICICIT",
+      "subject": "",
+      "received_at": "2026-10-05T16:02:00",
+      "body": "Dear Customer, 527220 is your OTP to login to iMobile. Never share OTP. -ICICI",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "otp"
+      },
+      "tags": [
+        "noise",
+        "otp"
+      ]
+    },
+    {
+      "id": "g059",
+      "source": "sms",
+      "sender": "VK-SWIGGY",
+      "subject": "",
+      "received_at": "2026-11-07T15:00:00",
+      "body": "Craving biryani? Get FLAT Rs.125 OFF + free delivery on orders above Rs.399! Use code TREAT125. Order now: swig.gy/x1 T&C",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "promo"
+      },
+      "tags": [
+        "noise",
+        "promo"
+      ]
+    },
+    {
+      "id": "g060",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-09T08:06:00",
+      "body": "Pre-approved Personal Loan of Rs.5,00,000 at 10.75% p.a. is waiting for you! Get it in 10 secs. Click hdfcbk.io/a/xyz T&C apply",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "promo"
+      },
+      "tags": [
+        "noise",
+        "promo"
+      ]
+    },
+    {
+      "id": "g061",
+      "source": "email",
+      "sender": "offers@myntra.com",
+      "subject": "Offers for you",
+      "received_at": "2026-11-11T13:37:00",
+      "body": "<html><body><h1>END OF REASON SALE</h1><p>Flat 50-80% OFF + extra ₹300 off on orders above ₹1,499. Shop now!</p></body></html>",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "promo"
+      },
+      "tags": [
+        "noise",
+        "promo"
+      ]
+    },
+    {
+      "id": "g062",
+      "source": "sms",
+      "sender": "BZ-AMZPAY",
+      "subject": "",
+      "received_at": "2026-10-13T21:45:00",
+      "body": "Get up to Rs.500 cashback on your first electricity bill payment via Amazon Pay UPI. Offer valid till 30 Nov. T&C",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "promo"
+      },
+      "tags": [
+        "noise",
+        "promo"
+      ]
+    },
+    {
+      "id": "g063",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-15T19:52:00",
+      "body": "Your HDFC Bank Credit Card XX8812 statement is generated. Total due: Rs.12,450.00, Min due: Rs.620.00. Due date: 18-11-2026. Pay now to avoid charges.",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "reminder"
+      },
+      "tags": [
+        "noise",
+        "reminder"
+      ]
+    },
+    {
+      "id": "g064",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-10-17T21:16:00",
+      "body": "Pre-debit notification: Rs.649.00 will be debited from A/c XX4521 on 05-11-26 towards NETFLIX mandate UMRN HDFC2269780438581762.",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "reminder"
+      },
+      "tags": [
+        "noise",
+        "reminder"
+      ]
+    },
+    {
+      "id": "g065",
+      "source": "sms",
+      "sender": "VM-TSSPDC",
+      "subject": "",
+      "received_at": "2026-11-19T13:48:00",
+      "body": "TSSPDCL: Bill for USC 110234567 for Nov-26 is Rs.1342.00, due date 18-11-2026. Pay online at tssouthernpower.com",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "reminder"
+      },
+      "tags": [
+        "noise",
+        "reminder"
+      ]
+    },
+    {
+      "id": "g066",
+      "source": "sms",
+      "sender": "VK-KBCLTD",
+      "subject": "",
+      "received_at": "2026-10-21T08:10:00",
+      "body": "Congratulations! Your mobile no. has WON Rs.25,00,000 in KBC Lucky Draw. To claim send your bank details to kbc.claim@gmail.com",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "spam"
+      },
+      "tags": [
+        "noise",
+        "spam"
+      ]
+    },
+    {
+      "id": "g067",
+      "source": "sms",
+      "sender": "VM-RWDSIN",
+      "subject": "",
+      "received_at": "2026-11-23T16:12:00",
+      "body": "Dear Customer, your 8,450 reward points worth Rs.2,112 will expire today! Redeem now at bit.ly/redeem-pts-now",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "spam"
+      },
+      "tags": [
+        "noise",
+        "spam"
+      ]
+    },
+    {
+      "id": "g068",
+      "source": "sms",
+      "sender": "VM-SBIINB",
+      "subject": "",
+      "received_at": "2026-10-25T21:52:00",
+      "body": "Dear Customer, the available balance in your A/c X4521 is Rs.23,456.00 as on 14-11-2026 10:30. -SBI",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "info"
+      },
+      "tags": [
+        "noise",
+        "info"
+      ]
+    },
+    {
+      "id": "g069",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-27T09:27:00",
+      "body": "Your UPI PIN for HDFC Bank A/c XX4521 was changed successfully on 02-11-26. Not you? Call 18002586161",
+      "expected": {
+        "is_transaction": false,
+        "noise_type": "info"
+      },
+      "tags": [
+        "noise",
+        "info"
+      ]
+    },
+    {
+      "id": "g070",
+      "source": "sms",
+      "sender": "VM-SBIINB",
+      "subject": "",
+      "received_at": "2026-11-14T18:27:00",
+      "body": "Rs 2,000.00 debited from a/c **4521 on 14-11-26. Avl bal Rs 18,230.00",
+      "expected": {
+        "is_transaction": true,
+        "merchant": null,
+        "gross_amount": "2000.00",
+        "net_amount": "2000.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-11-14",
+        "category": null,
+        "expect_review": true
+      },
+      "tags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "g071",
+      "source": "sms",
+      "sender": "AD-HDFCBK",
+      "subject": "",
+      "received_at": "2026-11-21T11:53:00",
+      "body": "Txn of INR 1,850.00 done on A/c XX4521 at 21-11-26 Info: BIL*23373528*ONLINE. Call 18002586161 if not you.",
+      "expected": {
+        "is_transaction": true,
+        "merchant": null,
+        "gross_amount": "1850.00",
+        "net_amount": "1850.00",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": null,
+        "original_reference_id": null,
+        "txn_date": "2026-11-21",
+        "category": null,
+        "expect_review": true
+      },
+      "tags": [
+        "ambiguous"
+      ]
+    },
+    {
+      "id": "g_redeliver",
+      "source": "sms",
+      "sender": "VM-SBIUPI",
+      "subject": "",
+      "received_at": "2026-10-19T15:16:00",
+      "body": "Dear UPI user A/C X4521 debited by 289.50 on date 19Oct26 trf to SWIGGY Refno 091141707536. If not u? call 1800111109. -SBI",
+      "expected": {
+        "is_transaction": true,
+        "merchant": "Swiggy",
+        "gross_amount": "289.50",
+        "net_amount": "289.50",
+        "direction": "debit",
+        "status": "success",
+        "txn_type": "payment",
+        "reference_id": "091141707536",
+        "original_reference_id": null,
+        "txn_date": "2026-10-19",
+        "category": "Food delivery",
+        "expect_review": false
+      },
+      "tags": [
+        "redelivery"
+      ],
+      "redelivery_of": "g002"
+    }
+  ],
+  "sql_questions": [
+    {
+      "id": "q01",
+      "question": "How much did I spend in total in October 2026?",
+      "expected_value": 21965.8,
+      "expected_ids": [
+        "g001",
+        "g002",
+        "g006",
+        "g009",
+        "g010",
+        "g011",
+        "g013",
+        "g015",
+        "g020",
+        "g021",
+        "g027",
+        "g033",
+        "g034",
+        "g040",
+        "g041",
+        "g043",
+        "g044",
+        "g047",
+        "g048",
+        "g055"
+      ],
+      "aggregation": "sum",
+      "note": "refunds netted, failed excluded"
+    },
+    {
+      "id": "q02",
+      "question": "What was my food delivery spend in November 2026?",
+      "expected_value": 1507.0,
+      "expected_ids": [
+        "g003",
+        "g004",
+        "g005"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q03",
+      "question": "How much have I spent at Swiggy overall?",
+      "expected_value": 1235.5,
+      "expected_ids": [
+        "g001",
+        "g002",
+        "g003"
+      ],
+      "aggregation": "sum",
+      "note": "duplicate Razorpay receipt must not double count"
+    },
+    {
+      "id": "q04",
+      "question": "What is my net spend on train travel after cancellation refunds?",
+      "expected_value": 1965.5,
+      "expected_ids": [
+        "g047",
+        "g048",
+        "g049"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q05",
+      "question": "How many of my transactions failed or were declined?",
+      "expected_value": 6,
+      "expected_ids": [
+        "g024",
+        "g025",
+        "g026",
+        "g030",
+        "g031",
+        "g032"
+      ],
+      "aggregation": "count",
+      "note": ""
+    },
+    {
+      "id": "q06",
+      "question": "How much money did I get back from refunds and cancellations?",
+      "expected_value": 5563.4,
+      "expected_ids": [
+        "g038",
+        "g039",
+        "g050",
+        "g051",
+        "g052"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q07",
+      "question": "How much did I pay for subscriptions?",
+      "expected_value": 1417.0,
+      "expected_ids": [
+        "g027",
+        "g028",
+        "g029"
+      ],
+      "aggregation": "sum",
+      "note": "failed Spotify mandate excluded"
+    },
+    {
+      "id": "q08",
+      "question": "How much did I spend eating out at restaurants and cafes?",
+      "expected_value": 2848.5,
+      "expected_ids": [
+        "g022",
+        "g043",
+        "g044",
+        "g045",
+        "g046"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q09",
+      "question": "What was my single largest expense in November 2026?",
+      "expected_value": 6999.0,
+      "expected_ids": [
+        "g023"
+      ],
+      "aggregation": "max",
+      "note": ""
+    },
+    {
+      "id": "q10",
+      "question": "How much money did I send to friends?",
+      "expected_value": 1850.0,
+      "expected_ids": [
+        "g015",
+        "g016"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q11",
+      "question": "What was my total income in November 2026?",
+      "expected_value": 85025.0,
+      "expected_ids": [
+        "g019",
+        "g054"
+      ],
+      "aggregation": "sum",
+      "note": ""
+    },
+    {
+      "id": "q12",
+      "question": "What was my average cab or bike ride cost in October 2026?",
+      "expected_value": 238.67,
+      "expected_ids": [
+        "g009",
+        "g010",
+        "g011"
+      ],
+      "aggregation": "avg",
+      "note": ""
+    },
+    {
+      "id": "q13",
+      "question": "Which category did I spend the most on in October 2026?",
+      "expected_value": 5999.0,
+      "expected_ids": [
+        "g033",
+        "g041"
+      ],
+      "aggregation": "group_sum",
+      "note": "answer category: Education",
+      "expected_group": "Education"
+    }
+  ]
+}

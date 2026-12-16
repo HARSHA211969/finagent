@@ -1,0 +1,32 @@
+# One command:  docker compose up --build        -> UI + API on http://localhost:8000, MCP on :8001/mcp
+# With local models:  docker compose --profile ollama up --build   (then: docker compose exec ollama ollama pull <model>)
+services:
+  api:
+    build: .
+    env_file: [{ path: .env, required: false }]
+    environment:
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434/v1}
+    ports: ["8000:8000"]
+    volumes: ["ledger:/data", "./secrets:/app/secrets:ro"]
+    restart: unless-stopped
+
+  mcp:
+    build: .
+    command: ["python", "-m", "finagent.mcp_server", "--http", "--host", "0.0.0.0", "--port", "8001"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434/v1}
+    ports: ["8001:8001"]
+    volumes: ["ledger:/data", "./secrets:/app/secrets:ro"]
+    depends_on: [api]
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ollama"]
+    ports: ["11434:11434"]
+    volumes: ["ollama:/root/.ollama"]
+
+volumes:
+  ledger:
+  ollama:
