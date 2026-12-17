@@ -117,8 +117,10 @@ Money is stored as **integer paise**. The `ledger` view exposes rupees.
 | Setup | Field F1 (golden / **holdout**) | Noise rejection | Auto-commit precision (golden / holdout) | Text-to-SQL exec. accuracy (oracle / e2e) | p95 / message | Cost / 100 receipts |
 |---|---|---|---|---|---|---|
 | Rules only (no LLM) | 0.992 / **0.777** | 1.00 | 0.96 / 0.50 | n/a | 0.8 ms | $0 |
-| Rules + Gemini fallback (`gemini-flash-lite-latest` extract, `gemini-flash-latest` SQL) | 0.989 / **0.931** | 1.00 | 0.95 / 0.57 | *pending (free-tier quota)* / **0.92 (12/13, all first attempt)** | <1 ms (LLM only on ~6% of msgs) | $0 (free tier) |
+| Rules + Gemini fallback (`gemini-flash-lite-latest` extract, `gemini-flash-latest` SQL) | 0.989 / **0.931** | 1.00 | 0.95 / 0.57 | **1.00 (13/13)**¹ / **0.92 (12/13)**, all on the first attempt | <1 ms (LLM only on ~6% of msgs) | $0 (free tier) |
 | Local quantized model via Ollama | *run `make eval-local`* | | | | | |
+
+¹ Oracle run used `gemini-flash-lite-latest` for SQL too (the flash model's free daily quota was used up), so even the smaller model gets every question right when extraction is perfect.
 
 Ledger checks (all setups): idempotent re-run ✅, cross-source duplicate caught ✅, refund-link accuracy 1.00.
 
